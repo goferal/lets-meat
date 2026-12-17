@@ -1,3 +1,5 @@
+import { enabled, Submit } from './Submit'
+import Wheel from './Wheel'
 import React, { useEffect, useState } from 'react'
 import { createRoot } from 'react-dom/client'
 import { Icon, Search, Credit, PageIntro, More } from './common'
@@ -176,6 +178,7 @@ function Home({ items, saved, toggle }) {
           before you go.
         </p>
       </section>
+      <Wheel />
     </div>
   )
 }
@@ -236,6 +239,7 @@ function Stories({ slug }) {
           These pieces draw on local reporting and public records. Next we’re taking a seat at the
           bar. The first question for the regulars is simple. Who brought you here the first time?
         </p>
+        {enabled && <More to="#submit/story">Share your story</More>}
       </div>
     </div>
   )
@@ -483,8 +487,9 @@ function App() {
     window.scrollTo(0, 0)
     document.querySelector('main')?.focus({ preventScroll: true })
     document.title =
-      (nav[page] || (page === 'saved' ? 'Saved raffles' : 'Upper Midwest meat raffles')) +
-      ' | Let’s Meat'
+      (nav[page] ||
+        (page === 'submit' && 'Share a tip') ||
+        (page === 'saved' ? 'Saved raffles' : 'Upper Midwest meat raffles')) + ' | Let’s Meat'
   }, [hash])
   useEffect(() => {
     const t = setTimeout(() => setNotice(''), 2500)
@@ -511,6 +516,7 @@ function App() {
     history: <History />,
     library: <Library part={part} />,
     about: <About />,
+    submit: enabled ? <Submit initial={part} /> : null,
   }
   return (
     <>
