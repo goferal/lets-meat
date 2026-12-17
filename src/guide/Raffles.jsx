@@ -1,3 +1,6 @@
+import { enabled } from './Submit'
+import { lazy, Suspense } from 'react'
+const TownMap = lazy(() => import('./TownMap'))
 import React, { useState } from 'react'
 import { Icon, Search, PageIntro, More } from './common'
 import { displayDate, time, key, match, address, calendar, nextWeekend } from './schedule'
@@ -117,6 +120,7 @@ export function Rows({ items, saved, toggle }) {
 }
 export function Raffles({ items, saved, toggle, prefill = '', onlySaved = false, today }) {
   const [q, setQ] = useState(prefill)
+  const [showMap, setShowMap] = useState(false)
   const [state, setState] = useState('')
   const [when, setWhen] = useState('')
   const filtered = items.filter((e) => !onlySaved || saved.has(key(e)))
@@ -168,6 +172,11 @@ export function Raffles({ items, saved, toggle, prefill = '', onlySaved = false,
         </div>
       )}
       <div className="summary">
+        {filtered.length > 0 && (
+          <button className="textlink" aria-pressed={showMap} onClick={() => setShowMap(!showMap)}>
+            {showMap ? 'Hide map' : 'Show map'}
+          </button>
+        )}
         <span role="status">
           {list.length} {list.length === 1 ? 'raffle' : 'raffles'} · Central time
         </span>
@@ -177,6 +186,11 @@ export function Raffles({ items, saved, toggle, prefill = '', onlySaved = false,
           </button>
         )}
       </div>
+      {showMap && list.length > 0 && (
+        <Suspense fallback={<p>Loading map…</p>}>
+          <TownMap list={list} choose={setQ} />
+        </Suspense>
+      )}
       {list.length ? (
         <Rows items={list} saved={saved} toggle={toggle} />
       ) : (
@@ -197,6 +211,11 @@ export function Raffles({ items, saved, toggle, prefill = '', onlySaved = false,
             </More>
           )}
         </div>
+      )}
+      {enabled && (
+        <p className="footnote">
+          <More to="#submit/raffle">Suggest a raffle or send a correction</More>
+        </p>
       )}
       <p className="fine footnote">
         Each listing links to a published schedule. We haven’t called the venues. Check ahead for
