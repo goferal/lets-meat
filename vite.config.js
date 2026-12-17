@@ -5,5 +5,6 @@ import react from '@vitejs/plugin-react'
 // If previewing at goferal.github.io/lets-meat instead, change base to '/lets-meat/'.
 export default defineConfig({
   plugins: [react()],
+  build: { rollupOptions: { input: { main: 'index.html', classic: 'classic.html' } } },
   base: '/',
 })
