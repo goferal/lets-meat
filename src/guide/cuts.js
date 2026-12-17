@@ -1,0 +1,216 @@
+// The linked chart supports temperature guidance. The recipes are original.
+const safety = {
+  source: 'Safe temperatures · FoodSafety.gov',
+  sourceUrl: 'https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures',
+}
+
+export const cuts = [
+  {
+    name: 'Ribeye',
+    animal: 'Beef',
+    method: 'Pan sear',
+    description:
+      'Those little white streaks are marbling. As the fat melts, it seasons the skillet. Save a spoonful for your toast.',
+    recipe: 'Ribeye with horseradish butter',
+    serves: 'Serves 2',
+    ingredients: [
+      '1 boneless ribeye, 16 oz and 1¼ inches thick',
+      '½ tsp fine salt and ¼ tsp black pepper',
+      '1 tsp canola oil',
+      '2 tbsp softened butter',
+      '2 tsp prepared horseradish, drained',
+      '2 slices of rye bread',
+    ],
+    steps: [
+      'Stir the horseradish into the butter. Pat the steak dry, season both sides and heat the oil in a heavy skillet over medium-high heat.',
+      'Sear 3 minutes per side. Lower the heat to medium and turn every minute until a thermometer in the thickest part, away from fat, reads at least 145°F. Allow about 10 to 15 minutes total.',
+      'Rest on a clean board for 5 minutes under the horseradish butter. Meanwhile, toast the rye in a spoonful of pan drippings. Slice the steak across the grain and pile it onto the toast.',
+    ],
+    ...safety,
+  },
+  {
+    name: 'Pork chops',
+    animal: 'Pork',
+    method: 'Pan sear',
+    description:
+      'A center-cut chop comes from the loin. It’s lean, so get the apples going first and give the chops your full attention.',
+    recipe: 'Orchard chops with cider and mustard',
+    serves: 'Serves 2',
+    ingredients: [
+      '2 boneless pork loin chops, 1 inch thick',
+      '½ tsp fine salt and ¼ tsp black pepper',
+      '1 tbsp canola oil',
+      '1 firm apple, cored and sliced',
+      '½ cup apple cider',
+      '1 tbsp whole-grain mustard',
+    ],
+    steps: [
+      'Heat the oil in a skillet over medium heat. Brown the apple slices for 4 minutes, stirring occasionally, then transfer to a plate.',
+      'Season the chops. Sear in the skillet over medium-high heat for 3 minutes per side. Turn the heat to medium and add the cider and mustard.',
+      'Simmer for about 3 to 6 minutes more, until a thermometer in the center of each chop reads at least 145°F. Rest on a clean plate for at least 3 minutes.',
+      'Meanwhile, return the apples to the pan and boil the sauce until glossy, about 3 minutes. Spoon over the chops.',
+    ],
+    ...safety,
+  },
+  {
+    name: 'Chicken thighs',
+    animal: 'Chicken',
+    method: 'Roast',
+    description:
+      'Thighs give you rich dark meat under a layer of skin. Keep that skin above the onions so it crisps in the oven.',
+    recipe: 'Sheet-pan thighs with lemon and red onion',
+    serves: 'Serves 4',
+    ingredients: [
+      '4 bone-in, skin-on chicken thighs, about 2 lb',
+      '1 large red onion, cut into 8 wedges',
+      '1 lemon, half sliced and half reserved',
+      '1 tbsp olive oil',
+      '1 tsp dried oregano and ¾ tsp fine salt',
+    ],
+    steps: [
+      'Heat the oven to 425°F. Spread the onion and sliced lemon on a rimmed sheet pan. Pat the thighs dry and rub them with oil, oregano and salt.',
+      'Lay the chicken skin side up over the onions, leaving a little room between pieces. Roast 35 to 45 minutes, until a thermometer in the thickest part of each thigh, clear of the bone, reads at least 165°F.',
+      'Rest 5 minutes. Squeeze the reserved lemon over the hot onions and serve them alongside the chicken.',
+    ],
+    ...safety,
+  },
+  {
+    name: 'Chuck roast',
+    animal: 'Beef',
+    method: 'Braise',
+    description:
+      'Chuck comes from the shoulder. Give the connective tissue a long, slow braise and you’ll get beef you can cut with a spoon.',
+    recipe: 'Sunday pot roast with rye and onions',
+    serves: 'Serves 6',
+    ingredients: [
+      '1 boneless beef chuck roast, 3 lb',
+      '1 tsp fine salt and ½ tsp black pepper',
+      '1 tbsp canola oil',
+      '2 yellow onions, thickly sliced',
+      '2 cups low-sodium beef broth',
+      '2 tbsp Worcestershire sauce',
+      '6 thick slices of rye toast',
+    ],
+    steps: [
+      'Heat the oven to 325°F. Season the beef. In a Dutch oven over medium-high heat, brown it in the oil for about 4 minutes per broad side.',
+      'Lift out the roast. Soften the onions for 5 minutes. Add the broth and Worcestershire, scrape up the browned bits and bring to a simmer.',
+      'Return the roast to the pot. Cover and braise in the oven for 3 to 4 hours. The center must reach at least 145°F on a thermometer. Keep cooking until a fork twists easily in the meat, well past that minimum.',
+      'Rest for 15 minutes before pulling the beef into chunks. Skim the fat off the broth. Serve the meat and onions on rye with a bowl of broth for dipping.',
+    ],
+    ...safety,
+  },
+  {
+    name: 'Bratwurst',
+    animal: 'Pork',
+    method: 'Simmer and sear',
+    description:
+      'Fresh pork brats are raw sausage in a casing. A gentle simmer keeps the links intact, and a few minutes in a dry skillet give them their snap.',
+    recipe: 'Skillet brats with mustard onions',
+    serves: 'Serves 4',
+    ingredients: [
+      '4 fresh, uncooked pork bratwurst, about 1 lb',
+      '1 large yellow onion, thinly sliced',
+      '1 cup apple cider',
+      '1 tbsp whole-grain mustard',
+      '4 brat buns',
+    ],
+    steps: [
+      'Arrange the brats and onion in a skillet. Add the cider, bring to a gentle simmer and cover. Cook 12 to 16 minutes, turning once.',
+      'Transfer the links to a second skillet over medium heat. Turn frequently for 5 to 8 minutes, until browned and a thermometer inserted lengthwise into the center of each brat reads at least 160°F.',
+      'Meanwhile, boil the onion mixture uncovered for 5 to 8 minutes until just syrupy. Stir in the mustard and spoon the onions over the brats in their buns.',
+    ],
+    ...safety,
+  },
+  {
+    name: 'Chicken wings',
+    animal: 'Chicken',
+    method: 'Roast',
+    description:
+      'A whole wing splits into a drumette, a flat and a tip. The first two belong on the rack. Save the tips for stock.',
+    recipe: 'Maple hot sauce wings',
+    serves: 'Serves 4',
+    ingredients: [
+      '2 lb split chicken wings, tips removed',
+      '1 tbsp canola oil',
+      '½ tsp fine salt',
+      '3 tbsp cayenne hot sauce',
+      '2 tbsp melted butter',
+      '1 tbsp pure maple syrup',
+    ],
+    steps: [
+      'Heat the oven to 425°F. Set an oven-safe rack on a rimmed sheet pan. Pat the wings dry, toss with oil and salt, and spread out on the rack.',
+      'Roast for 40 to 50 minutes, flipping halfway through. Check the meatiest part of the pieces with a thermometer, avoiding bone. Cook to at least 165°F.',
+      'In a clean bowl, whisk the hot sauce, melted butter and maple syrup. Toss the hot wings in the sauce just before serving.',
+    ],
+    ...safety,
+  },
+  {
+    name: 'Ground beef',
+    animal: 'Beef',
+    method: 'Griddle',
+    description:
+      'An 80/20 package gives you 80 percent lean beef and 20 percent fat. Work it gently for a burger with a loose, juicy center.',
+    recipe: 'Tavern burgers with sharp cheddar',
+    serves: 'Serves 4',
+    ingredients: [
+      '1 lb ground beef, 80/20',
+      '½ tsp fine salt and ¼ tsp black pepper',
+      '4 slices sharp cheddar',
+      '4 toasted hamburger buns',
+      '12 dill pickle chips',
+      '2 tbsp yellow mustard',
+    ],
+    steps: [
+      'Divide the beef into four equal portions. Shape into patties ½ inch thick. Make a shallow thumbprint in the middle of each and season both sides.',
+      'Heat a cast-iron skillet or griddle over medium-high heat. Cook in batches if needed. Allow 3 to 5 minutes per side, adding cheddar for the last minute.',
+      'Slide a food thermometer in from the side to check the center of each patty. Cook to at least 160°F. Serve on toasted buns with pickles and mustard.',
+    ],
+    ...safety,
+  },
+  {
+    name: 'Pork shoulder',
+    animal: 'Pork',
+    method: 'Braise',
+    description:
+      'The package might say Boston butt. It’s the upper shoulder, streaked with enough fat to stay juicy through an afternoon in the oven.',
+    recipe: 'Cider pulled pork on soft rolls',
+    serves: 'Serves 8',
+    ingredients: [
+      '3 lb boneless pork shoulder, cut into 4 pieces',
+      '1 tsp fine salt and 2 tsp smoked paprika',
+      '1 yellow onion, sliced',
+      '1 cup apple cider',
+      '2 tbsp cider vinegar',
+      '8 soft rolls and 2 cups prepared coleslaw',
+    ],
+    steps: [
+      'Heat the oven to 325°F. Rub the pork with salt and paprika. Spread the onion across the bottom of a Dutch oven and set the pork on top.',
+      'Pour the cider and vinegar around the meat. Bring to a simmer on the stove, cover and braise in the oven for 3 to 4 hours. Check every piece with a thermometer for at least 145°F, then continue well past that point until the pork pulls apart easily.',
+      'Rest for 15 minutes. Skim the fat from the liquid, shred the pork and stir in enough onion and pan juices to coat it. Top the rolls with pork and slaw.',
+    ],
+    ...safety,
+  },
+  {
+    name: 'Chicken breast',
+    animal: 'Chicken',
+    method: 'Pan sear',
+    description:
+      'Breast meat cooks quickly at the thin end. Split it horizontally into cutlets so both ends finish together.',
+    recipe: 'Crispy chicken with dill pickle sauce',
+    serves: 'Serves 4',
+    ingredients: [
+      '2 boneless, skinless chicken breasts, 1 lb total',
+      '½ tsp fine salt',
+      '½ cup mayonnaise, divided',
+      '2 tbsp minced dill pickles and 1 tsp pickle brine',
+      '1 cup panko breadcrumbs',
+      '3 tbsp canola oil',
+    ],
+    steps: [
+      'Make the sauce first. Stir ¼ cup mayonnaise together with the pickles and brine and refrigerate it.',
+      'Split each breast horizontally into two thin cutlets. Season with salt, coat in the remaining mayonnaise and press into the panko. Discard any coating left in the prep dishes.',
+      'Heat the oil in a wide skillet over medium heat. Fry in batches for about 3 to 5 minutes per side. Insert a thermometer from the side into the thickest part of each cutlet and cook to at least 165°F. Serve with the chilled sauce.',
+    ],
+    ...safety,
+  },
+]
